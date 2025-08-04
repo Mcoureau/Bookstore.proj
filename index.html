@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dom Bookstore</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header/menu of the site -->
+  <header>
+    <h4 class="booknook" id="book-nook">Book Nook</h4>
+    <nav>
+      <ul>
+        <li><a href="#welcome">Home</a></li>
+        <li><a href="#book-nook">Book Nook</a></li>
+        <li><a href="#add-to-store">Add a Book</a></li>
+        <li>
+          <img
+            id="mode-toggle"
+            src="https://cdn-icons-png.flaticon.com/512/869/869869.png"
+            alt="Toggle Dark Mode"
+            style="width:30px; cursor:pointer;"
+          />
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main content of the site -->
+  <main class="main-content">
+    <h1 id="welcome">Welcome to the Book Nook</h1>
+    <img
+      src="https://i.pinimg.com/originals/29/cd/bd/29cdbdcc53da3e3c988ca9544fbfa03e.gif"
+      alt="Book GIF"
+      width="500"
+      height="200"
+    />
+    <h2 id="book-quote">“Books are a uniquely portable magic.” ― Stephen King</h2>
+  </main>
+
+  <!-- Form to add a book -->
+  <section class="searchcontainer">
+    <h2>Add a Book to the Store</h2>
+        <form id="book-form">
+      <input type="text" name="title" placeholder="Book Title" required />
+      <input type="text" name="author" placeholder="Author" required />
+      <input type="text" name="PUBLISHER" placeholder="Publisher" required />
+      <button type="submit">Add Book</button>
+    </form>
+  </section>
+
+  <!-- Table to display books -->
+  <table id="book-table">
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Author</th>
+        <th>Publisher</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="book-list">
+      <!-- Book entries will be added here -->
+    </tbody>
+  </table>
+
+<!-- Enables Javascript to work-->
+  <script src="index.js"></script>
+
+  <footer>
+    <p>© 2025 Book Nook. All rights reserved.</p>
+    <p>Created by Melissa Coureau</p>
+  </footer>
+</body>
+</html>
